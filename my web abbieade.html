@@ -1,0 +1,424 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>AbbieAde Collection - Affordable Fashion in Nigeria</title>
+
+<meta name="description" content="Shop stylish and affordable fashion at AbbieAde Collection.">
+<meta name="google-site-verification" content="google9f052e7ad7b71065">
+
+<link rel="icon" href="https://i.imgur.com/7PLhNoh.png">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+<style>
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+}
+
+/* NAV */
+nav {
+  display: flex;
+  justify-content: space-between;
+  padding: 15px 30px;
+  border-bottom: 1px solid #eee;
+  position: sticky;
+  top: 0;
+  background: white;
+}
+
+nav h1 {
+  color: #ff69b4;
+  font-size: 1.2rem;
+}
+
+nav a {
+  margin-left: 15px;
+  text-decoration: none;
+  color: black;
+}
+
+/* HERO */
+.hero {
+  height: 80vh;
+  background: url("https://images.unsplash.com/photo-1521334884684-d80222895322") center/cover;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+.hero h2 {
+  font-size: 2rem;
+}
+
+.hero button {
+  padding: 10px 20px;
+  background: black;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+/* PRODUCTS */
+.products {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px,1fr));
+  gap: 20px;
+  padding: 20px;
+}
+
+.product {
+  border: 1px solid #eee;
+  padding: 10px;
+  text-align: center;
+}
+
+.product img {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+}
+
+.product button {
+  background: black;
+  color: white;
+  border: none;
+  padding: 8px;
+  width: 100%;
+  cursor: pointer;
+}
+
+/* CONTACT */
+.contact {
+  max-width: 500px;
+  margin: 40px auto;
+  padding: 20px;
+  background: #fff0f5;
+  border-radius: 10px;
+}
+
+input, textarea {
+  width: 100%;
+  padding: 10px;
+  margin: 10px 0;
+}
+
+/* FLAGS */
+.flag-box img {
+  display: none;
+  width: 120px;
+  margin-top: 10px;
+}
+
+/* FOOTER */
+footer {
+  text-align: center;
+  padding: 20px;
+  border-top: 1px solid #eee;
+}
+
+/* WHATSAPP */
+.whatsapp {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background: #25D366;
+  color: white;
+  padding: 12px 18px;
+  border-radius: 50px;
+  text-decoration: none;
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAV -->
+<nav>
+  <h1>AbbieAde Collection</h1>
+  <div>
+    <a href="#">Home</a>
+    <a href="#shop">Shop</a>
+    <a href="#contact">Contact</a>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <div>
+    <h2>Soft Girl Fashion Made for You</h2>
+    <button onclick="document.getElementById('shop').scrollIntoView()">Shop Now</button>
+  </div>
+</section>
+
+<!-- SHOP -->
+<h2 id="shop" style="text-align:center;">New Arrivals</h2>
+
+<section class="products">
+
+  <div class="product">
+    <img src="https://i.imgur.com/5FxoKz3.jpeg">
+    <h3>Soft Girl Outfit</h3>
+    <p>₦8,000</p>
+    <a href="https://paystack.com/pay/YOUR-LINK" target="_blank">
+      <button>Buy</button>
+    </a>
+  </div>
+
+  <div class="product">
+    <img src="https://i.imgur.com/TSCLDxd.jpeg">
+    <h3>Aesthetic Bag</h3>
+    <p>₦10,000</p>
+    <a href="https://paystack.com/pay/YOUR-LINK" target="_blank">
+      <button>Buy</button>
+    </a>
+  </div>
+
+  <div class="product">
+    <img src="https://i.imgur.com/jj3NyBo.jpeg">
+    <h3>Luxury Maroon Bag</h3>
+    <p>₦12,000</p>
+    <a href="https://paystack.com/pay/YOUR-LINK" target="_blank">
+      <button>Buy</button>
+    </a>
+  </div>
+  
+
+</section>
+
+<!-- CONTACT -->
+<section class="contact" id="contact">
+  <h2>Contact Us</h2>
+
+  <form action="https://formspree.io/f/mkokaopy" method="POST">
+    <input type="text" name="name" placeholder="Your Name" required>
+    <input type="email" name="email" placeholder="Your Email" required>
+    <textarea name="message" placeholder="Your Message" required></textarea>
+    <button type="submit">Send</button>
+  </form>
+
+  <p>Email: adeayo695@gmail.com</p>
+  <p>WhatsApp: +2348037498087</p>
+</section>
+
+<!-- FLAGS -->
+<h2 style="text-align:center;">Select a Country</h2>
+
+<div style="text-align:center;">
+<select onchange="showFlag(this.value)">
+  <option value="">Choose country</option>
+  <option value="ng">Nigeria</option>
+  <option value="us">USA</option>
+  <option value="gb">UK</option>
+</select>
+
+<div class="flag-box">
+  <img id="ng" src="https://flagcdn.com/w320/ng.png">
+  <img id="us" src="https://flagcdn.com/w320/us.png">
+  <img id="gb" src="https://flagcdn.com/w320/gb.png">
+</div>
+</div>
+
+<!-- FOOTER -->
+<footer>
+  © 2026 AbbieAde Collection
+</footer>
+
+<!-- WHATSAPP -->
+<a href="https://wa.me/2348037498087" class="whatsapp" target="_blank">
+Chat
+</a>
+
+<!-- SCRIPT -->
+<script>
+function showFlag(country) {
+  let flags = document.querySelectorAll('.flag-box img');
+  flags.forEach(flag => flag.style.display = "none");
+
+  if(country) {
+    document.getElementById(country).style.display = "block";
+  }
+}
+</script>
+
+</body>
+</html>
+<nav>
+  <h2>AbbieAde Collection</h2>
+  <button onclick="toggleCart()">Cart (<span id="count">0</span>)</button>
+</nav>
+
+<div class="products">
+
+  <div class="product">
+    <img src="https://i.imgur.com/5FxoKz3.jpeg" width="100%">
+    <p>₦8000</p>
+    <button onclick="addToCart('Soft Girl Outfit', 8000)">Add to Cart</button>
+  </div>
+
+  <div class="product">
+    <img src="https://i.imgur.com/TSCLDxd.jpeg" width="100%">
+    <p>₦10000</p>
+    <button onclick="addToCart('Aesthetic Bag', 10000)">Add to Cart</button>
+  </div>
+  <div class="product">
+    <img src="<div class="product">
+    <img src="https://i.imgur.com/jj3NyBo.jpeg" width="100%">
+    <p>₦12000</p>
+    <button onclick="addToCart('Aesthetic Bag', 10000)">Add to Cart</button>
+  </div>
+<!-- CART -->
+<div class="cart" id="cart" style="display:none;">
+  <h3>Your Cart</h3>
+  <ul id="cartItems"></ul>
+
+  <p>Total: ₦<span id="total">0</span></p>
+
+  <input type="email" id="email" placeholder="Enter your email">
+
+  <button onclick="pay()">Checkout</button>
+
+  <hr>
+
+  <h4>Track Order</h4>
+  <input id="trackInput" placeholder="Enter Order ID">
+  <button onclick="trackOrder()">Track</button>
+  <p id="trackResult"></p>
+</div>
+
+<!-- ADMIN DASHBOARD -->
+<div class="admin">
+  <h3>Admin Dashboard</h3>
+  <button onclick="loadAdmin()">Load Orders</button>
+  <div id="adminPanel"></div>
+</div>
+
+<script>
+let cart = [];
+let orders = JSON.parse(localStorage.getItem("orders")) || [];
+
+function addToCart(name, price) {
+  cart.push({name, price});
+  updateCart();
+}
+
+function updateCart() {
+  let list = document.getElementById("cartItems");
+  list.innerHTML = "";
+
+  let total = 0;
+
+  cart.forEach(item => {
+    let li = document.createElement("li");
+    li.textContent = item.name + " - ₦" + item.price;
+    list.appendChild(li);
+    total += item.price;
+  });
+
+  document.getElementById("total").textContent = total;
+  document.getElementById("count").textContent = cart.length;
+}
+
+function toggleCart() {
+  let cartBox = document.getElementById("cart");
+  cartBox.style.display = cartBox.style.display === "none" ? "block" : "none";
+}
+
+/* ---------------- PAYMENT ---------------- */
+function pay() {
+  let email = document.getElementById("email").value;
+  let amount = document.getElementById("total").textContent;
+
+  if(!email) {
+    alert("Enter your email");
+    return;
+  }
+
+  var handler = PaystackPop.setup({
+    key: 'YOUR_PUBLIC_KEY',
+    email: email,
+    amount: amount * 100,
+    currency: "NGN",
+
+    callback: function(response){
+
+      let order = {
+        id: response.reference,
+        email: email,
+        items: cart,
+        total: amount,
+        status: "Processing",
+        date: new Date().toLocaleString()
+      };
+
+      orders.push(order);
+      localStorage.setItem("orders", JSON.stringify(orders));
+
+      alert(
+`PAYMENT SUCCESSFUL 🎉
+
+Order ID: ${order.id}
+Status: ${order.status}
+Total: ₦${order.total}`
+      );
+
+      window.location.href = "?track=" + order.id;
+    },
+
+    onClose: function(){
+      alert('Payment cancelled');
+    }
+  });
+
+  handler.openIframe();
+}
+
+/* ---------------- TRACK ORDER ---------------- */
+function trackOrder(){
+  let id = document.getElementById("trackInput").value;
+
+  let order = orders.find(o => o.id === id);
+
+  if(!order){
+    document.getElementById("trackResult").innerText = "Order not found";
+    return;
+  }
+
+  document.getElementById("trackResult").innerText =
+  `Order ID: ${order.id}
+Status: ${order.status}
+Total: ₦${order.total}`;
+}
+
+/* ---------------- ADMIN ---------------- */
+function loadAdmin(){
+  let panel = document.getElementById("adminPanel");
+  panel.innerHTML = "";
+
+  orders.forEach((o, index) => {
+    panel.innerHTML += `
+      <div style="border:1px solid #ddd; padding:10px; margin:10px;">
+        <b>${o.id}</b><br>
+        ${o.email}<br>
+        ₦${o.total}<br>
+
+        Status:
+        <select onchange="updateStatus(${index}, this.value)">
+          <option ${o.status=="Processing"?"selected":""}>Processing</option>
+          <option ${o.status=="Shipped"?"selected":""}>Shipped</option>
+          <option ${o.status=="Delivered"?"selected":""}>Delivered</option>
+        </select>
+      </div>
+    `;
+  });
+}
+
+function updateStatus(index, status){
+  orders[index].status = status;
+  localStorage.setItem("orders", JSON.stringify(orders));
+}
+</script>
+
+</body>
+</html>
